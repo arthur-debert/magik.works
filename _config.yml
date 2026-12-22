@@ -12,6 +12,8 @@ exclude:
   - node_modules
   - vendor
   - README.md
+  - Brewfile
+  - bin
   - blog.md
   - _layouts/post.html
   - _posts

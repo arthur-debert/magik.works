@@ -5,7 +5,8 @@ Main Magik Works website, hosted on GitHub Pages.
 ## Structure
 
 This repository contains the content for the [magik.works](https://magik.works)
-website.
+website. GitHub Pages builds the Markdown pages with Jekyll on every push to
+`main`.
 
 ## DNS Configuration
 
